@@ -1,0 +1,9 @@
+streamlit==1.37.1
+pillow==10.4.0
+torch
+diffusers==0.30.3
+transformers==4.44.2
+accelerate==0.33.0
+safetensors==0.4.4
+langdetect==1.0.9
+deep-translator==1.11.4
